@@ -4,7 +4,13 @@ HappyTable is for a front-of-house manager at a small restaurant. When a few tab
 
 [Prototype](https://htmlpreview.github.io/?https://github.com/jmceniff/genai-practice/blob/96652b52ee5398d284991ed857c13d724e4899a6/index.html)
 
-[Github](https://github.com/jmceniff/genai-practice)
+[GitHub repository](https://github.com/jmceniff/genai-practice)
+
+## Final project documents
+
+- [Final Product Requirements Document](prd-final.md)
+- [Implementation and Ethics](implementation-ethics.md)
+- Checkpoint evidence: [peer feedback](#response-to-peer-feedback), [evaluation](#evaluation), [before and after](#before-and-after), and [risk response](#risk-response)
 
 [Demo Video](https://drive.google.com/file/d/1osGMeDcbcIt-ihj9Z7pBQ6pYK4n-mE-u/view?usp=sharing)
 
@@ -14,7 +20,7 @@ To try the change a classmate asked for in my last peer review feedback, pick th
 
 The intended AI task is to turn a manager’s sentence into a table count, a time window, a discount, an optional dish and a short offer diners can read. In V2, JavaScript is used to match the familiar phrases and fill in a sentence template provided on the platform. The manager still has the ability to change the details and wording before publishing the offer on HappyTable.
 
-The editing, discount checks, publishing and expiry all run in the browser. The restaurants and sample offers are fictional for this demonstration (except Traditions). Offers you publish appear in the same tab and disappear when the webpage the site is opened on refreshes.
+The editing, discount checks, publishing and expiry all run in the browser. The restaurants and sample offers are fictional for this demonstration (except Traditions). Offers you publish appear in the same tab and disappear when the page refreshes.
 
 _________________________________________________________
 
@@ -76,7 +82,7 @@ ______________________________________________________
 
 ## AI-use disclosure
 
-I used Claude to help generate the HappyTable HTML page and JavaScript for the first prototype and the initial V2. I used ChatGPT Codex for further enhancement with the new sol 6.2 model and to overcome the pushbacks received fromm Claude when trying to improve the app UI and features.
+I used Claude to help generate the HappyTable HTML page and JavaScript for the first prototype and the initial V2. I used ChatGPT Codex for further enhancement with the new sol 6.2 model and to overcome the pushbacks received from Claude when trying to improve the app UI and features.
 
 ## Two prompt excerpts
 
@@ -95,4 +101,8 @@ The peer reviews gave me two concrete things to go back to, the first mentioned 
 
 ## AI inside HappyTable
 
-The intended input is one sentence from a restaurant manager. The output is an editable offer with the table count, times, discount, optional dish and diner wording. The current page uses JavaScript patterns and a text template created by prompting Claude, and the review screen labels that step **Simulated AI**. The manager chooses the final terms and presses Publish after receiving various confirmation checks received from HappyTable hen creating offers.
+The intended input is one sentence from a restaurant manager. The output is an editable offer with the table count, times, discount, optional dish and diner wording. The current page uses JavaScript patterns and a text template created by prompting Claude, and the review screen labels that step **Simulated AI**. The manager chooses the final terms and presses Publish after receiving various confirmation checks received from HappyTable when creating offers.
+
+## Final-stage AI-use update
+
+Instinct compiled the course brief and milestone instructions into a reference PDF. I used ChatGPT (Alfred) to help organize and draft the final PRD and implementation/ethics write-up, using the published V2 README, checkpoint evaluation and my project chat as source material. This was documentation assistance; the submitted checkpoint prototype still uses the same browser rules and template, not a live AI model.
