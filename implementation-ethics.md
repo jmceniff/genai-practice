@@ -3,7 +3,7 @@ Jack McEniff · ESTM 60244 · December 2026
 
 ## Product judgment
 
-I placed focus on the restaurant managers because they are the person who knows a few tables are empty and can decide whether an offer makes sense. I wanted to test whether a manager could put a quick service note into HappyTable and get to an offer they would actually be willing to put the restaurant’s name on? A broad chatbot or a booking app would have added work without answering that question. The intended AI job is to take the note apart and turn it into editable terms and a draft. I deliberately left publishing as a separate decision for the manager.
+I placed focus on the restaurant managers because they are the person who knows best when a few tables are going to be empty and can decide whether an offer makes sense. I wanted to test whether a manager could put a quick service note into HappyTable and get to an offer they would actually be willing to put the restaurant’s name on? A broad chatbot or a booking app would have added work without answering that question. The intended AI job is to take the note apart and turn it into editable terms and a draft. I deliberately left publishing as a separate decision for the manager.
 
 The checkpoint changed what I paid attention to. Drafting an offer looked like the hard part at first. In peer review, a comment about a salmon offer showed that even when the manager supplied the missing end time and discount, the old warning and wording stayed on screen. The problem was not just that the system missed information. The manager’s correction did not reliably reach the result. V2 updates the generated copy when the manager fixes a field, and the diner view makes it possible to check what the approved offer actually says.
 
