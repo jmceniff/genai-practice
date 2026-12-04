@@ -8,7 +8,7 @@ HappyTable is for a front-of-house manager at a small restaurant. When a few tab
 
 ## Final project documents
 
-- [Final Product Requirements Document](prd-final.md)
+- [Final Product Requirements Document](prdfinal.md)
 - [Implementation and Ethics](implementation-ethics.md)
 - Checkpoint evidence: [peer feedback](#response-to-peer-feedback), [evaluation](#evaluation), [before and after](#before-and-after), and [risk response](#risk-response)
 
