@@ -19,7 +19,7 @@ The manager is the primary user on HappyTable, The diner view demonstrates the r
 | Interpret everyday phrasing and write offer copy | Simulated, JavaScript looks for known expressions and fills the platform's template, there is no live AI model involved. |
 | Review, correct and approve | Functional, with manual decisions, providing the manager with control over the count, times, discount, optional dish and final wording. |
 | Publish, display and expire | HappyTable is Functional within the browser, with the feed currently implementing sample data. New offers disappear when the page is refreshed and are not shared to the public. |
-| Live restaurant adoption | this feature is not yet implemented, there are no accounts signed up to the HappyTable service, no bookings, cross-device publishing or integration with restaurant systems. |
+| Live restaurant adoption | This feature is not yet implemented, there are no accounts signed up to the HappyTable service, no bookings, cross-device publishing or integration with restaurant systems. |
 
 The checkpoint is a standalone HTML page with JavaScript, the manager form and diner feed are two views of the same page, which is unique to this current prototype. The browser processes the note, checks the edited terms and stores new offers for the current page session. No model or backend is connected at this point in time, and the [submitted V2 prototype](https://htmlpreview.github.io/?https://github.com/jmceniff/genai-practice/blob/96652b52ee5398d284991ed857c13d724e4899a6/index.html) has remained unchanged.
 
